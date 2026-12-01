@@ -31,6 +31,8 @@ a{color:#111}a:hover{color:#000}
 header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
 .lnk::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
 .lnk:hover::after{transform:scaleX(1)}
+header nav > div > a:first-child{font-family:'Kaushan Script',cursive !important;font-size:32px;text-decoration:none !important;color:#111111;border-bottom:0}
+.nav-links{align-items:center}
 .pill-short{display:none}
 .pill{transition:background .25s,color .25s,transform .25s;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media (max-width:560px){.pill{font-size:16px;padding:12px 16px}}
@@ -269,7 +271,7 @@ header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
     <nav aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
       <div style="display: flex; align-items: center; gap: 40px">
         <a href="#top" style="font-family: 'Kaushan Script', cursive; font-size: 32px; text-decoration: none; color: #111111">Sai Tejaswi</a>
-        <div class="nav-links" style="display: flex; gap: 32px; align-items: center; font-weight: 500; font-size: 22px">
+        <div class="nav-links" style="display: flex; gap: 32px; align-items: center; font-weight: 500; font-size: 20px">
           <a class="lnk" href="#work">Work</a>
                     <a class="lnk" href="#story">About</a>
         </div>
@@ -306,7 +308,7 @@ header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
       <span style="color: #6B6B6B">I sketch to think.</span> I listened for a living. Now I design so people don’t need to ask for help.
     </p>
     <div style="margin-top: 32px; max-width: 980px">
-        <div class="t-intro" style="max-width: 62ch"><div><p>UX and Product Designer in Tampere, Finland. Three years on IBM’s technical support desk taught me where people actually get stuck — now I turn that into research, interaction design and prototypes you can click.</p><div></div></div></div>
+        <div class="t-intro" style="max-width: 62ch"><div><p>UX and Product Designer in Tampere, Finland. Three years on IBM’s technical support desk taught me where people actually get stuck. Now I turn that into research, interaction design and prototypes you can click.</p><div></div></div></div>
         <ul aria-label="What I bring" style="list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px">
           <li class="proof">User research</li><li class="proof">Interaction design</li><li class="proof">Design systems</li><li class="proof">WCAG 2.2</li><li class="proof">AI prototyping</li>
         </ul>
@@ -336,7 +338,7 @@ header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
 
     <div style="display: flex; flex-direction: column; gap: 88px">
 
-      <!-- CASE 01 · TINY TREASURES -->
+      <!-- CASE 01: TINY TREASURES -->
       <a class="work" href="tiny-treasures.html" style="display: block; text-decoration: none; color: #111111">
         <div class="stage stage-light" style="position: relative; height: 700px; background: #F2F2F0; border-radius: 32px; overflow: hidden; box-sizing: border-box">
           <span class="ghost" aria-hidden="true" style="position: absolute; right: -20px; bottom: -110px; font-size: 460px; font-weight: 900; line-height: 1; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.5px #D9D9D6; pointer-events: none">01</span>
@@ -350,7 +352,7 @@ header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
 
         <div class="wk-text" style="margin-top: 32px; display: flex; justify-content: space-between; align-items: flex-start; gap: 32px">
           <div style="max-width: 880px">
-            <p class="t-meta" style="margin: 0 0 12px">End-to-end case study · Mobile app · Sep 2025 – May 2026</p>
+            <p class="t-meta" style="margin: 0 0 12px">End-to-end case study, mobile app, Sep 2025 – May 2026</p>
             <h3 class="ttl" style="margin: 0; font-size: 52px; font-weight: 900; letter-spacing: -0.035em; line-height: 1.05">Tiny Treasures</h3>
             <p class="t-desc" style="margin: 16px 0 0; max-width: 62ch">Parents give outgrown kids’ things away because listing them takes longer than they’re worth. Research with 25 parents, then a marketplace built around photo-first listing, age-and-size search and visible seller trust.</p>
             <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px"><span class="tag">Research with 25 parents</span><span class="tag">UX/UI design</span><span class="tag">AI-assisted listing</span><span class="tag">Live front-end prototype</span></div>
@@ -359,10 +361,27 @@ header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
         </div>
       </a>
 
-      <!-- CASE 02 · FAIR-PRICE DELIVERY -->
+      <!-- CASE 02: FAIR-PRICE DELIVERY -->
+            <a class="work" href="laundry.html" style="display: block; text-decoration: none; color: #111111">
+        <div class="stage mock" style="position: relative; height: 620px; background: #F2F2F0; border-radius: 32px; overflow: hidden; display: flex; justify-content: center; align-items: center; padding: 0 56px; box-sizing: border-box">
+          <img class="mock-img" src="images/5eefb36f7b6cbfc9a252e9a4509d4ece.webp" alt="Laptop showing the redesigned laundry booking page, with one hour locked and two upcoming hours ready to release" style="position: relative; z-index: 1; width: 100%; height: auto; max-height: 100%; object-fit: contain; display: block" loading="lazy" decoding="async">
+          <span class="ghost" aria-hidden="true" style="position: absolute; right: -20px; bottom: -110px; font-size: 460px; font-weight: 900; line-height: 1; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.5px #D9D9D6; pointer-events: none">02</span>
+        </div>
+
+        <div class="wk-text" style="margin-top: 32px; display: flex; justify-content: space-between; align-items: flex-start; gap: 32px">
+          <div style="max-width: 880px">
+            <p class="t-meta" style="margin: 0 0 12px">UX audit and redesign, desktop web app, Nov 2026</p>
+            <h3 class="ttl" style="margin: 0; font-size: 52px; font-weight: 900; letter-spacing: -0.035em; line-height: 1.05">POAS redesign</h3>
+            <p class="t-desc" style="margin: 16px 0 0">I booked three hours in my building’s laundry room, needed one, and the system would not let me give the rest back. Three usability problems, and a redesign that lets residents release the hours they will not use.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px"><span class="tag">Usability review</span><span class="tag">Interaction design</span><span class="tag">Accessible status cues</span></div>
+          </div>
+          <span class="wk-go" aria-hidden="true">→</span>
+        </div>
+      </a>
+
       <a class="work" href="pickde.html" style="display: block; text-decoration: none; color: #111111">
         <div class="stage stage-light" style="position: relative; height: 700px; background: #F2F2F0; border-radius: 32px; overflow: hidden; display: flex; justify-content: center; align-items: flex-start; gap: 22px; padding: 0 24px; box-sizing: border-box">
-          <span class="ghost" aria-hidden="true" style="position: absolute; right: -20px; bottom: -110px; font-size: 460px; font-weight: 900; line-height: 1; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.5px #D9D9D6; pointer-events: none">02</span>
+          <span class="ghost" aria-hidden="true" style="position: absolute; right: -20px; bottom: -110px; font-size: 460px; font-weight: 900; line-height: 1; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.5px #D9D9D6; pointer-events: none">03</span>
           <div class="pk" role="img" aria-label="Pickde home, dish and cart screens with the app’s three promises">
             <img class="pk-s pk-1" src="images/bb2c968523dac19f1a90da42418c6580.webp" alt="" loading="lazy" decoding="async">
             <img class="pk-s pk-2" src="images/757a6df906aec5aeceacedb3842a16a9.webp" alt="" loading="lazy" decoding="async">
@@ -372,7 +391,7 @@ header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
 
         <div class="wk-text" style="margin-top: 32px; display: flex; justify-content: space-between; align-items: flex-start; gap: 32px">
           <div style="max-width: 880px">
-            <p class="t-meta" style="margin: 0 0 12px">End-to-end case study · Mobile app · Nov 2024 – Mar 2025</p>
+            <p class="t-meta" style="margin: 0 0 12px">End-to-end case study, mobile app, Nov 2024 – Mar 2025</p>
             <h3 class="ttl" style="margin: 0; font-size: 52px; font-weight: 900; letter-spacing: -0.035em; line-height: 1.05">Pickde</h3>
             <p class="t-desc" style="margin: 16px 0 0; max-width: 62ch">The price in the app is rarely the price on the menu. A survey of 78 people, then a delivery concept where the menu price holds, every fee is shown before checkout, and a missing item takes three taps to report.</p>
             <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px"><span class="tag">Survey of 78 people</span><span class="tag">UX/UI design</span><span class="tag">WCAG 2.2 AA checks</span><span class="tag">16-screen prototype</span></div>
@@ -381,11 +400,11 @@ header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
         </div>
       </a>
 
-      <!-- CASE 03 · NOKIA -->
+      <!-- CASE 03: NOKIA -->
       <a class="work" href="nokia.html" style="display: block; text-decoration: none; color: #111111">
         <div class="stage stage-nk" style="position: relative; height: 520px; background: #0E0E0E; color: #FFFFFF; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; padding: 56px; box-sizing: border-box">
-          <span class="ghost" aria-hidden="true" style="position: absolute; right: -20px; bottom: -110px; font-size: 460px; font-weight: 900; line-height: 1; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.5px #3A3A3A; pointer-events: none">03</span>
-          <div style="font-size: 20px; color: #BBBBBB; position: relative">Work under NDA — screens and details stay private.</div>
+          <span class="ghost" aria-hidden="true" style="position: absolute; right: -20px; bottom: -110px; font-size: 460px; font-weight: 900; line-height: 1; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.5px #3A3A3A; pointer-events: none">04</span>
+          <div style="font-size: 20px; color: #BBBBBB; position: relative">Work under NDA. Screens and details stay private.</div>
           <div style="position: relative">
             <div class="nk-h" style="font-size: 88px; font-weight: 900; letter-spacing: -0.045em; line-height: .98">Real product.<br><span style="color: transparent; -webkit-text-stroke: 1.5px #FFFFFF">Real constraints.</span></div>
             <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px">
@@ -399,33 +418,17 @@ header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
 
         <div class="wk-text" style="margin-top: 32px; display: flex; justify-content: space-between; align-items: flex-start; gap: 32px">
           <div style="max-width: 880px">
-            <p class="t-meta" style="margin: 0 0 12px">Industry experience · Enterprise web app · 2025, 6 months</p>
+            <p class="t-meta" style="margin: 0 0 12px">Industry experience, enterprise web app, 2025 (6 months)</p>
             <h3 class="ttl" style="margin: 0; font-size: 52px; font-weight: 900; letter-spacing: -0.035em; line-height: 1.05">UX/UI Trainee at Nokia</h3>
-            <div class="t-desc" style="margin: 16px 0 0; max-width: 62ch"><p>Six months on a live enterprise web app moving to a new version — working inside an existing design system, building only what was missing, and making accessibility something the team could check.</p><p></p></div>
+            <div class="t-desc" style="margin: 16px 0 0; max-width: 62ch"><p>Six months on a live enterprise web app moving to a new version. I worked inside an existing design system, built only what was missing, and made accessibility something the team could check.</p><p></p></div>
             <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px"><span class="tag">Figma</span><span class="tag">Design system</span><span class="tag">Accessibility documentation</span><span class="tag">Under NDA</span></div>
           </div>
           <span class="wk-go" aria-hidden="true">→</span>
         </div>
       </a>
 
-      <!-- CASE 04 · FOOD DELIVERY PRACTICE -->
-      <a class="work" href="food-delivery.html" style="display: block; text-decoration: none; color: #111111">
-        <div class="stage mock" style="position: relative; height: 620px; background: #F2F2F0; border-radius: 32px; overflow: hidden; display: flex; justify-content: center; align-items: center">
-          <img class="mock-img" src="images/b344a2bb6bdd981156d0dcb5bd81c038.webp" alt="Two phone mockups showing the food delivery app’s onboarding screens" style="position: relative; z-index: 1; height: 100%; width: auto; max-width: 100%; object-fit: contain; display: block; mix-blend-mode: multiply" loading="lazy" decoding="async">
-          <span class="ghost" aria-hidden="true" style="position: absolute; right: -20px; bottom: -110px; font-size: 460px; font-weight: 900; line-height: 1; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.5px #D9D9D6; pointer-events: none">04</span>
-        </div>
-
-        <div class="wk-text" style="margin-top: 32px; display: flex; justify-content: space-between; align-items: flex-start; gap: 32px">
-          <div style="max-width: 880px">
-            <p class="t-meta" style="margin: 0 0 12px">Practice project · Mobile app</p>
-            <h3 class="ttl" style="margin: 0; font-size: 52px; font-weight: 900; letter-spacing: -0.035em; line-height: 1.05">Food delivery app</h3>
-            <p class="t-desc" style="margin: 16px 0 0">Where I learned the craft. Twenty connected screens built from my own style guide, reusable components and a clickable Figma prototype.</p>
-            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px"><span class="tag">UI design</span><span class="tag">Components</span><span class="tag">Prototyping</span></div>
+      <!-- CASE 04: FOOD DELIVERY PRACTICE -->
           </div>
-          <span class="wk-go" aria-hidden="true">→</span>
-        </div>
-      </a>
-    </div>
   </section><div class="band" aria-hidden="true" style="background: #0E0E0E; color: #FFFFFF; overflow: hidden; padding: 28px 0; transform: rotate(-1.5deg); margin: 20px -20px 60px">
     <div class="band-track" style="display: flex; width: max-content; gap: 48px; align-items: center; white-space: nowrap; font-size: 64px; font-weight: 900; letter-spacing: -0.03em">
       <span>Listen</span><span style="font-family: 'Kaushan Script', cursive; font-weight: 400">✎</span><span>Sketch</span><span style="font-family: 'Kaushan Script', cursive; font-weight: 400">✎</span><span>Prototype</span><span style="font-family: 'Kaushan Script', cursive; font-weight: 400">✎</span><span>Test</span><span style="font-family: 'Kaushan Script', cursive; font-weight: 400">✎</span><span style="color: transparent; -webkit-text-stroke: 1.5px #FFFFFF">Repeat</span><span style="font-family: 'Kaushan Script', cursive; font-weight: 400">✎</span>
@@ -442,7 +445,7 @@ header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
     <ol class="g4" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
       <li class="step"><span class="step-n">01</span><h3 class="t-h3">Listen first</h3><div class="t-body"><p></p><div></div><p></p><p><span>I </span><span>use </span><span>surveys </span><span>and </span><span>interviews </span><span>to </span><span>understand </span><span>people's </span><span>needs, </span><span>frustrations, </span><span>and </span><span>existing </span><span>behaviours </span><span>before </span><span>deciding </span><span>what </span><span>to </span><span>design. </span><span>In </span><span>Tiny </span><span>Treasures, </span><span>I </span><span>gathered </span><span>input </span><span>from </span><span>25 </span><span>parents; </span><span>in </span><span>Pickde, </span><span>I </span><span>surveyed </span><span>78 </span><span>people.</span></p><div></div></div></li>
       <li class="step"><span class="step-n">02</span><h3 class="t-h3">Sketch on paper</h3><p class="t-body">I use quick sketches to explore layouts and alternative ideas before committing to detailed screens. Drawing helps me work through possibilities early, when changes are still easy to make.</p></li>
-      <li class="step"><span class="step-n">03</span><h3 class="t-h3">Design in systems</h3><p class="t-body">Reusable components, consistent patterns and WCAG 2.2 checks — habits I built inside Nokia’s design system.</p></li>
+      <li class="step"><span class="step-n">03</span><h3 class="t-h3">Design in systems</h3><p class="t-body">Reusable components, consistent patterns and WCAG 2.2 checks. Habits I built inside Nokia’s design system.</p></li>
       <li class="step"><span class="step-n">04</span><h3 class="t-h3">Prototype and build</h3><p class="t-body">I turn flows into clickable Figma prototypes, and use AI coding tools to build front-end prototypes people can click through.</p></li>
     </ol>
   </section>
@@ -451,9 +454,9 @@ header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
   <section id="skills" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 24px">
     <h2 style="margin: 0 0 32px; font-size: 48px; font-weight: 900; letter-spacing: -0.03em; line-height: 1.05">Skills &amp; tools</h2>
     <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1.5px solid #111111">
-      <div class="sk-col"><h3 class="t-h3">Research</h3><p class="t-body">Surveys and interviews · Research synthesis · Personas and journey maps · Competitive analysis · Heuristic evaluation</p></div>
-      <div class="sk-col"><h3 class="t-h3">Design</h3><p class="t-body">Interaction design · Information architecture · UX writing · Design systems · Accessibility (WCAG 2.2)</p></div>
-      <div class="sk-col"><h3 class="t-h3">Tools &amp; AI</h3><p class="t-body">Figma prototyping · AI-assisted prototyping · AI coding tools · VS Code · Sketching and painting</p></div>
+      <div class="sk-col"><h3 class="t-h3">Research</h3><p class="t-body">Surveys and interviews, research synthesis, personas and journey maps, competitive analysis, heuristic evaluation</p></div>
+      <div class="sk-col"><h3 class="t-h3">Design</h3><p class="t-body">Interaction design, information architecture, UX writing, design systems, accessibility (WCAG 2.2)</p></div>
+      <div class="sk-col"><h3 class="t-h3">Tools &amp; AI</h3><p class="t-body">Figma prototyping, AI-assisted prototyping, AI coding tools, VS Code, sketching and painting</p></div>
     </div>
   </section>
 
@@ -492,7 +495,7 @@ header nav > div > a{display:inline-flex;align-items:center;min-height:44px}
       </div>
       <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 120px; padding-top: 24px; border-top: 1px solid #333333">
         <span style="font-family: 'Kaushan Script', cursive; font-size: 26px">Sai Tejaswi</span>
-        <span class="t-meta" style="color: #BBBBBB">Tampere, Finland · Designed with a pencil first · 2026</span>
+        <span class="t-meta" style="color: #BBBBBB">Tampere, Finland. 2026</span>
       </div>
     </div>
   </section>
